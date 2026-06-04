@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mindic – Bun venit la sat</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══ NAVBAR ═══ -->
+  <nav>
+    <a href="#" class="nav-logo">
+      <div class="nav-logo-icon">M</div>
+      Mindic
+    </a>
+    <div class="nav-center">
+      <a href="#hero">Acasă</a>
+      <a href="#stiri">Știri</a>
+      <a href="#despre">Despre</a>
+    </div>
+    <div class="nav-right">
+      <button class="btn-signup">Sign up</button>
+      <button class="btn-login">Login</button>
+    </div>
+  </nav>
+
+  <!-- ═══ HERO ═══ -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-tag">Bun venit la satul</div>
+    <h1 class="hero-title">MINDIC</h1>
+    <p class="hero-desc">
+      Descoperă adevărata frumusețe a unui sat din inima Moldovei, cu tradiții și oameni minunați.
+    </p>
+    <a href="#despre" class="btn-despre">Despre</a>
+  </section>
+
+  <!-- ═══ ULTIMELE ȘTIRI ═══ -->
+  <section id="stiri">
+    <div class="stiri-border">
+      <div class="stiri-header">
+        <h2 class="stiri-title">Ultimele Știri</h2>
+        <a href="#" class="stiri-vezi">Vezi toate</a>
+      </div>
+
+      <div class="carousel-outer" id="carouselOuter">
+        <button class="car-arrow left" id="prevBtn" aria-label="Înapoi">&#8592;</button>
+        <div class="carousel-track" id="carouselTrack">
+
+          <div class="news-card">
+            <div class="news-img-wrap">
+              <img src="https://realitatea.md/wp-content/uploads/2023/03/336399197_566850588737384_1170695617890053209_n-900x505.jpg" alt="Revenirea lui Dorin Recean" loading="lazy"/>
+            </div>
+            <div class="news-body">
+              <div class="news-card-title">Revenirea lui Dorin Recean în satul de baștină</div>
+              <a href="#" class="btn-vezi">Vezi</a>
+            </div>
+          </div>
+
+          <div class="news-card">
+            <div class="news-img-wrap">
+              <img src="https://locuri.md/wp-content/uploads/2024/09/vila-mandac-parc.jpg" alt="Vila Ohanovca" loading="lazy"/>
+            </div>
+            <div class="news-body">
+              <div class="news-card-title">Vila Ohanovica în 2024. Oportunități.</div>
+              <a href="#" class="btn-vezi">Vezi</a>
+            </div>
+          </div>
+
+          <div class="news-card">
+            <div class="news-img-wrap">
+              <img src="https://www.moldpres.md/uploads/0/images/large/990a848f8f3e33210195d64d3ffc574d_526505912-1343510351113277-3334805106370805210-n_688e023100876.jpg" alt="Festival" loading="lazy"/>
+            </div>
+            <div class="news-body">
+              <div class="news-card-title">A șaptea ediție a festivalului "Portul Popular și al Pâinii"</div>
+              <a href="#" class="btn-vezi">Vezi</a>
+            </div>
+          </div>
+
+          <div class="news-card">
+            <div class="news-img-wrap">
+              <img src="https://lh4.googleusercontent.com/proxy/uyX_MxTQAtY2_FAZy6jPHgH7PL6_3t-8E62uh_7rd8ljxaJnYiQcfr_jpwAxw23Wc6Fb4QteSKKJzeVRwcbmwSgzSyt7_GkrUeSqNHa1YOo" alt="Social" loading="lazy"/>
+            </div>
+            <div class="news-body">
+              <div class="news-card-title">Program social pentru familii cu venituri reduse lansat în sat</div>
+              <a href="#" class="btn-vezi">Vezi</a>
+            </div>
+          </div>
+
+          <div class="news-card">
+            <div class="news-img-wrap">
+              <img src="https://www.moldpres.md/uploads/0/images/large/990a848f8f3e33210195d64d3ffc574d_dji-0041_6912f281b1dde.jpg" alt="Infrastructura" loading="lazy"/>
+            </div>
+            <div class="news-body">
+              <div class="news-card-title">Renovarea drumului central din Mindic — progres mare</div>
+              <a href="#" class="btn-vezi">Vezi</a>
+            </div>
+          </div>
+
+        </div>
+        <button class="car-arrow right" id="nextBtn" aria-label="Înainte">&#8594;</button>
+      </div>
+
+      <div class="car-dots" id="carDots">
+        <button class="car-dot active" data-i="0"></button>
+        <button class="car-dot" data-i="1"></button>
+        <button class="car-dot" data-i="2"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ DESPRE LOCALITATE ═══ -->
+  <section id="despre">
+    <h2 class="despre-title reveal">Despre <span>Localitate</span></h2>
+
+    <div class="despre-grid">
+      <div class="despre-text reveal">
+        <p>
+          <strong>Satul Mindic</strong> este o localitate în <a href="#">Raionul Drochia</a> situată la latitudinea 48.018 longitudinea 27.927 și altitudinea de 156 metri față de nivelul mării.
+        </p>
+        <p>
+          Această localitate este în administrarea or. <a href="#">Drochia</a>.
+          Conform recensământului din anul 2004 populația este de 3.402 locuitori.
+        </p>
+        <p>
+          Distanța directă până în or. Drochia este de 12 km. Distanța directă până în or. Chișinău este de 153 km.
+        </p>
+        <a href="#" class="btn-legenda" id="btnLegenda">Legenda</a>
+      </div>
+
+      <div class="reveal">
+        <div class="map-wrap">
+          <iframe
+            class="map-frame"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=27.85,47.97,28.00,48.07&layer=mapnik&marker=48.018,27.927"
+            title="Harta Mindic"
+            loading="lazy"
+          ></iframe>
+          <div class="map-overlay" onclick="window.open('https://www.openstreetmap.org/?mlat=48.018&mlon=27.927#map=13/48.018/27.927','_blank')">
+            <span class="map-overlay-text">View Full Map</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ MODAL LEGENDA ═══ -->
+  <div class="modal-overlay" id="modalLegenda" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose" aria-label="Închide">&times;</button>
+      <p class="modal-text">
+        Satul Mândâc, din ținutul Sorocii, este atestat documentar pentru prima dată într-un hrisov data cu 11 martie 1631, moșia aparținând boierului Gheorghe Moțoc, în timpul domniei lui Moise Movilă. Apoi satul apare într-un document din 25 martie 1671 prin care Vasile Moțoc, din Mândic, vinde lui Ilie Moțoc, pitar partea lui din satul Șolcani, ținutul Soroca, cu 15 lei bătuți. Martori ai tranzacției au fost Prodan, Dâmian vătaful și alții din Horodiște, Mândic și Tilișăuca.
+      </p>
+    </div>
+  </div>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer>
+    <div class="footer-logo">
+      <div class="footer-logo-icon">M</div>
+      Mindic
+    </div>
+    <div class="footer-copy">© 2025 Primăria Mindic</div>
+    <div class="footer-links">
+      <a href="#">Acasă</a>
+      <a href="#stiri">Știri</a>
+      <a href="#despre">Despre</a>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
